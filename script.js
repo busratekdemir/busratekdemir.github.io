@@ -143,7 +143,7 @@
 
   $("copy").addEventListener("click", async () => {
     const u = UI[lang];
-    try { await navigator.clipboard.writeText("busratekdemir@gmail.com"); $("copy").textContent = u.copied; }
+    try { await navigator.clipboard.writeText("busratekdemirr@gmail.com"); $("copy").textContent = u.copied; }
     catch { $("copy").textContent = u.copyFail; }
     setTimeout(() => ($("copy").textContent = (lang === "tr" ? TR : EN).copy), 2000);
   });

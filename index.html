@@ -2,355 +2,105 @@
 <html lang="tr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Büşra Tekdemir kişisel portfolyo ve CV web sitesi. Yazılım mühendisliği, veri bilimi, makine öğrenmesi ve yapay zeka projeleri.">
-  <title>Büşra Tekdemir | Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Büşra Tekdemir | Full-stack geliştirici</title>
+  <meta name="claude:search" content="Kişisel portfolyo sitesi. Full-stack geliştirici Büşra Tekdemir'in web, veri ve mobil projelerini, her biri kendi temasında çizilmiş kutularla gösterir. Türkçe ve İngilizce okunur, projeler alana göre süzülür. Portfolio, developer portfolio, CV.">
+  <meta name="description" content="Yazılım mühendisliği 4. sınıf öğrencisi Büşra Tekdemir'in full-stack, veri ve mobil projeleri.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Büşra Tekdemir | Full-stack geliştirici">
+  <meta property="og:description" content="Full-stack, veri ve mobil projelerim.">
+  <meta property="og:url" content="https://busratekdemir.github.io/">
+  <meta property="og:image" content="https://busratekdemir.github.io/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/gabarito-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header" id="top">
-    <nav class="navbar" aria-label="Ana menü">
-      <a class="brand" href="#home" aria-label="Büşra Tekdemir ana sayfa">
-        <span class="brand-mark">BT</span>
-        <span>Büşra Tekdemir</span>
-      </a>
+  <a class="skip" href="#projeler" data-i18n="skip">Projelere geç</a>
 
-      <button class="menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
-      <ul class="nav-links">
-        <li><a href="#about">Hakkımda</a></li>
-        <li><a href="#education">Eğitim</a></li>
-        <li><a href="#skills">Yetenekler</a></li>
-        <li><a href="#projects">Projeler</a></li>
-        <li><a href="#goals">Hedefler</a></li>
-        <li><a href="#contact">İletişim</a></li>
-      </ul>
+  <header class="top">
+    <a class="brand" href="#ana">Büşra Tekdemir</a>
+    <nav aria-label="Menü" data-i18n-label="menu">
+      <a href="#projeler" data-i18n="navProjects">Projeler</a>
+      <a href="#yetenekler" data-i18n="navSkills">Yetenekler</a>
+      <a href="#hakkimda" data-i18n="navAbout">Hakkımda</a>
+      <a href="#iletisim" data-i18n="navContact">İletişim</a>
     </nav>
+    <div class="lang" role="group" aria-label="Dil / Language">
+      <button type="button" data-lang="tr" aria-pressed="true" aria-label="Türkçe">TR</button>
+      <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+    </div>
   </header>
 
   <main>
-    <section class="hero section" id="home">
-      <div class="hero-content reveal">
-        <p class="eyebrow">Software Engineering Student</p>
-        <h1>Büşra Tekdemir</h1>
-        <h2>Software Engineering Student | Data Science & iOS Development Enthusiast</h2>
-        <p class="hero-description">
-          Yazılım Mühendisliği 3. sınıf öğrencisiyim. Veri bilimi, makine öğrenmesi,
-          yapay zekâ ve mobil uygulama geliştirme alanlarında kendimi geliştirmeye
-          odaklanıyorum. Özellikle Swift ile iOS geliştirme ve Flutter ile cross-platform
-          mobil uygulama geliştirme konularına ilgi duyuyorum.
-        </p>
-        <div class="hero-actions">
-          <a class="btn primary" href="#projects">View Projects</a>
-          <a class="btn secondary" href="assets/busra-tekdemir-cv.html" download="Busra_Tekdemir_CV.html">Download CV</a>
-          <a class="btn ghost" href="https://github.com/busratekdemir" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a class="btn ghost" href="https://www.linkedin.com/in/büşra-t-a114b2244/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <section class="hero" id="ana">
+      <div class="hero-text">
+        <h1 data-i18n="heroTitle">Merhaba, ben Büşra. Arayüzden veritabanına kadar web uygulamaları geliştiriyorum.</h1>
+        <p data-i18n="heroText">Yazılım mühendisliği 4. sınıf öğrencisiyim. Full-stack geliştirici olarak çalışmak istiyorum; veri ve yapay zekâ tarafını da projelerime taşıyorum.</p>
+        <div class="actions">
+          <a class="btn solid" href="#projeler" data-i18n="heroProjects">Projeleri gör</a>
+          <a class="btn" id="cv" href="assets/Busra_Tekdemir_CV_TR.pdf" download data-i18n="heroCv">CV'yi indir (PDF)</a>
         </div>
       </div>
+      <div class="mosaic" id="mosaic"></div>
+    </section>
 
-      <div class="hero-visual reveal" aria-label="Veri bilimi ve yapay zeka temalı görsel">
-        <div class="floating-card profile-card">
-          <div class="avatar">B</div>
-          <div>
-            <strong>Data Science & Mobile</strong>
-            <span>Machine Learning · iOS Development · Swift · Flutter</span>
-          </div>
+    <section class="projects" id="projeler">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 data-i18n="projectsTitle">Projeler</h2>
+          <div class="filters" id="filters" role="group" aria-label="Projeleri süz" data-i18n-label="filterLabel"></div>
         </div>
-        <div class="code-window">
-          <div class="window-controls" aria-hidden="true">
-            <span></span>
-            <span></span>
-            <span></span>
-          </div>
-          <pre><code>model.fit(X_train, y_train)
-predictions = model.predict(X_test)
-accuracy_score(y_test, predictions)</code></pre>
-        </div>
-        <div class="chart-card">
-          <div class="chart-bars" aria-hidden="true">
-            <span style="height: 42%"></span>
-            <span style="height: 68%"></span>
-            <span style="height: 52%"></span>
-            <span style="height: 84%"></span>
-            <span style="height: 73%"></span>
-          </div>
-          <p>Predictive Modeling</p>
-        </div>
-        <div class="metric-card">
-          <span class="metric-value">3.03</span>
-          <span>GNO / 4.00</span>
-        </div>
+        <p class="sr" id="count" aria-live="polite"></p>
+        <div class="grid" id="featured"></div>
+        <h3 class="sub" id="smallTitle" data-i18n="smallTitle">Daha küçük işler</h3>
+        <div class="grid-small" id="small"></div>
+        <noscript><p>Projeleri görmek için JavaScript'i aç ya da <a href="https://github.com/busratekdemir">GitHub profilime</a> bak.</p></noscript>
       </div>
     </section>
 
-    <section class="section about" id="about">
-      <div class="section-heading reveal">
-        <p class="eyebrow">About Me</p>
-        <h2>Hakkımda</h2>
-      </div>
-      <div class="about-grid">
-        <article class="content-card reveal">
-          <p>
-            Yazılım Mühendisliği 3. sınıf öğrencisi olarak yazılım geliştirme, veri bilimi,
-            makine öğrenmesi ve mobil uygulama geliştirme alanlarında kendimi geliştirmeye
-            odaklanıyorum. Python ekosistemiyle veri analizi, özellik mühendisliği ve
-            makine öğrenmesi projeleri geliştirirken; Swift, Xcode ve Flutter ile mobil
-            uygulama geliştirme tarafında da deneyim kazanıyorum.
-          </p>
-          <p>
-            Amacım, gerçek hayat problemlerine veri odaklı, kullanıcı dostu ve sürdürülebilir
-            yazılım çözümleri üretmek.
-          </p>
-        </article>
-        <div class="about-highlights reveal">
-          <div>
-            <strong>Data Science</strong>
-            <span>Data Analysis, Machine Learning ve AI odaklı projeler</span>
-          </div>
-          <div>
-            <strong>iOS Development</strong>
-            <span>Swift, Xcode, UIKit ve SwiftUI ile mobil geliştirme</span>
-          </div>
-          <div>
-            <strong>Flutter & Mobile</strong>
-            <span>Cross-platform Mobile Development ve kullanıcı dostu arayüzler</span>
-          </div>
-        </div>
+    <section class="skills" id="yetenekler">
+      <div class="wrap">
+        <h2 data-i18n="skillsTitle">Arayüzden veriye yeteneklerim</h2>
+        <div class="layers" id="layers"></div>
       </div>
     </section>
 
-    <section class="section" id="education">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Education</p>
-        <h2>Eğitim</h2>
-      </div>
-      <div class="timeline-card reveal">
-        <div class="timeline-dot" aria-hidden="true"></div>
-        <div class="timeline-content">
-          <span class="date">2023 - Devam Ediyor</span>
-          <h3>Manisa Celal Bayar Üniversitesi</h3>
-          <p>Yazılım Mühendisliği · Lisans · 3. sınıf</p>
-          <p class="gpa">GNO: 3,03 / 4,00</p>
-          <div class="course-list" aria-label="Önemli dersler">
-            <span>Makine Öğrenmesi</span>
-            <span>Derin Öğrenme</span>
-            <span>İstatistiksel Veri Analizi</span>
-            <span>Veri Yapıları ve Algoritmalar</span>
-            <span>Veritabanı Yönetim Sistemleri</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section skills" id="skills">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Technical Skills</p>
-        <h2>Teknik Yetenekler</h2>
-      </div>
-      <div class="skills-grid">
-        <article class="skill-category reveal">
-          <h3>Programming Languages</h3>
-          <div class="tags"><span>JavaScript</span><span>Java</span><span>C</span><span>C#</span><span>Swift</span><span>Dart</span></div>
-        </article>
-        <article class="skill-category reveal">
-          <h3>Mobile Development</h3>
-          <div class="tags"><span>Swift</span><span>Xcode</span><span>iOS Development</span><span>UIKit</span><span>SwiftUI</span><span>Flutter</span><span>Dart</span><span>Cross-platform Mobile Development</span><span>Mobile UI Design</span></div>
-        </article>
-        <article class="skill-category reveal">
-          <h3>Frontend</h3>
-          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive Design</span></div>
-        </article>
-        <article class="skill-category reveal">
-          <h3>Backend & API</h3>
-          <div class="tags"><span>Node.js</span><span>Express.js</span><span>Flask</span><span>.NET Core</span><span>REST API</span><span>SOAP</span><span>gRPC</span></div>
-        </article>
-        <article class="skill-category reveal">
-          <h3>Data Science & AI</h3>
-          <div class="tags"><span>Data Analysis</span><span>Machine Learning</span><span>Deep Learning</span><span>Exploratory Data Analysis</span><span>Feature Engineering</span><span>Predictive Modeling</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>TensorFlow</span></div>
-        </article>
-        <article class="skill-category reveal">
-          <h3>Database & Data Engineering</h3>
-          <div class="tags"><span>SQL</span><span>Microsoft SQL Server</span><span>PostgreSQL</span><span>MySQL</span><span>SQLite</span><span>SSMS</span><span>Data Warehouse</span><span>ETL</span><span>SSIS</span><span>SSAS</span><span>OLAP</span></div>
-        </article>
-        <article class="skill-category reveal">
-          <h3>Data Visualization</h3>
-          <div class="tags"><span>Matplotlib</span><span>Seaborn</span><span>Data Storytelling</span></div>
-        </article>
-        <article class="skill-category reveal wide">
-          <h3>Tools & Platforms</h3>
-          <div class="tags"><span>Git</span><span>GitHub</span><span>Jupyter Notebook</span><span>VS Code</span><span>PyCharm</span><span>Visual Studio</span><span>Xcode</span><span>Postman</span></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section projects" id="projects">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Selected Work</p>
-        <h2>Projeler</h2>
-      </div>
-      <div class="projects-grid">
-        <article class="project-card reveal">
-          <div class="project-icon">01</div>
-          <h3>Akıllı Su Tüketimi Tahmin Sistemi</h3>
-          <p>İZSU su tüketim verileri üzerinde geliştirilen kapsamlı bir veri odaklı sistem projesidir. Projede veri ön işleme, tüketim tahmini, anomali analizi, veri ambarı, ETL süreçleri, OLAP küp analizi ve API entegrasyonları yer almaktadır. Sistem; makine öğrenmesi modeli, backend servisleri, veritabanı yönetimi ve web arayüzü entegrasyonlarını bir araya getirerek su tüketim verilerinin analiz edilmesini ve raporlanmasını hedefler.</p>
-          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>Express.js</span><span>Flask</span><span>.NET Core</span><span>REST API</span><span>SQL Server</span><span>SSIS</span><span>SSAS</span><span>OLAP</span><span>Machine Learning</span><span>Data Analysis</span></div>
-          <div class="project-actions">
-            <a href="https://github.com/busratekdemir/AkilliSuTuketimi" target="_blank" rel="noopener noreferrer">Repository</a>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-icon">02</div>
-          <h3>Human-AI Code Detector</h3>
-          <p>Kaynak kodların insan ya da yapay zekâ tarafından üretilip üretilmediğini sınıflandırmayı amaçlayan bir makine öğrenmesi projesidir. Metin madenciliği yaklaşımları kullanılarak farklı sınıflandırma algoritmaları karşılaştırılmış ve model performansı değerlendirilmiştir.</p>
-          <div class="tags"><span>Python</span><span>Scikit-learn</span><span>Machine Learning</span><span>Classification</span><span>Logistic Regression</span><span>Random Forest</span></div>
-          <div class="project-actions">
-            <a href="https://github.com/busratekdemir/human-ai-code-detector" target="_blank" rel="noopener noreferrer">Repository</a>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-icon">03</div>
-          <h3>Tiny House Management System</h3>
-          <p>C# ve ilişkisel veritabanı kullanılarak geliştirilen, kullanıcı, rezervasyon, ev yönetimi ve yorum süreçlerini içeren yönetim sistemi projesidir. Veri bütünlüğünü sağlamak amacıyla katmanlı mimari ve RDBMS prensipleri dikkate alınmıştır.</p>
-          <div class="tags"><span>C#</span><span>Windows Forms</span><span>SQL Server</span><span>ADO.NET</span><span>RDBMS</span></div>
-          <div class="project-actions">
-            <a href="https://github.com/busratekdemir/Tiny-House-Management" target="_blank" rel="noopener noreferrer">Repository</a>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-icon">04</div>
-          <h3>MotorMood</h3>
-          <p>Ses verilerinden sürüş tarzı sınıflandırması yapmayı amaçlayan makine öğrenmesi projesidir. Ses özellikleri çıkarılarak model eğitimi ve tahmin süreci gerçekleştirilmiştir.</p>
-          <div class="tags"><span>Python</span><span>Librosa</span><span>Scikit-learn</span><span>Tkinter</span><span>Audio Processing</span><span>Machine Learning</span></div>
-          <div class="project-actions">
-            <a href="https://github.com/busratekdemir/MotorMood" target="_blank" rel="noopener noreferrer">Repository</a>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-icon">05</div>
-          <h3>Kelime Ezberleme Uygulaması</h3>
-          <p>6 Sefer Tekrar Prensibini temel alan, kullanıcıların İngilizce kelimeleri kalıcı biçimde öğrenmesini hedefleyen bir masaüstü uygulamasıdır. Kayıt, giriş, kelime ekleme, quiz, günlük hedef, istatistik, ilerleme grafiği ve Wordle benzeri kelime tahmin modu içerir.</p>
-          <ul class="project-features">
-            <li>Kullanıcı yönetimi ve şifre sıfırlama</li>
-            <li>6 tekrar prensibine dayalı quiz sistemi</li>
-            <li>Başarı oranı, raporlama ve ilerleme takibi</li>
-          </ul>
-          <div class="tags"><span>Python 3</span><span>PyQt5</span><span>SQLite</span><span>pygame</span></div>
-          <div class="project-actions">
-            <a href="https://github.com/byigitakbulut/kelimeEzberleme" target="_blank" rel="noopener noreferrer">Repository</a>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-icon">06</div>
-          <h3>Catch the Turtle / Turtle Game</h3>
-          <p>Python ile geliştirilmiş basit ve eğlenceli bir masaüstü oyun projesidir. Kullanıcı, ekranda beliren kaplumbağayı yakalamaya çalışır; proje temel oyun mantığı, kullanıcı etkileşimi, skor sistemi ve zaman yönetimi kavramlarını pekiştirir.</p>
-          <div class="tags"><span>Python</span><span>Turtle Graphics</span><span>Game Development</span></div>
-          <div class="project-actions">
-            <a href="https://github.com/busratekdemir/Turtle-Game" target="_blank" rel="noopener noreferrer">Repository</a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section goals" id="goals">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Goals & Interests</p>
-        <h2>Hedeflerim ve İlgi Alanlarım</h2>
-      </div>
-      <div class="goals-panel reveal">
-        <p>
-          Veri bilimi, yapay zekâ ve mobil uygulama geliştirme alanlarında kendimi
-          geliştirerek; kullanıcı odaklı, veri destekli ve gerçek hayat problemlerine çözüm
-          üreten projeler geliştirmeyi hedefliyorum.
-        </p>
-        <div class="interest-cloud">
-          <span>Data Science</span><span>Machine Learning</span><span>Artificial Intelligence</span><span>iOS Development</span><span>Swift</span><span>Flutter</span><span>Mobile App Development</span><span>Backend Development</span><span>Data Analysis</span><span>Real-world Problem Solving</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="section achievements" id="achievements">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Achievements</p>
-        <h2>Başarılar ve Sertifikalar</h2>
-      </div>
-      <div class="achievement-grid">
-        <article class="content-card reveal">
-          <span class="date">BTK & Google</span>
-          <h3>Yapay Zeka Zirvesi 2024</h3>
-          <p>Veri odaklı yapay zekâ trendleri ve sektör uygulamaları üzerine etkinlik.</p>
-        </article>
-        <article class="content-card reveal">
-          <span class="date">Udemy</span>
-          <h3>Paralel Programlama - Python</h3>
-          <p>Büyük verilerin işlenmesinde optimizasyon ve paralel hesaplama konularına yönelik eğitim.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section language" id="language">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Language</p>
-        <h2>Yabancı Dil</h2>
-      </div>
-      <article class="language-card reveal">
+    <section class="about" id="hakkimda">
+      <div class="wrap about-grid">
         <div>
-          <h3>İngilizce</h3>
-          <p>B2 Seviyesi</p>
+          <h2 data-i18n="aboutTitle">Hakkımda</h2>
+          <p data-i18n="about1">Manisa Celal Bayar Üniversitesi'nde yazılım mühendisliği okuyorum. En çok, bir fikrin veritabanı tablosundan ekrandaki düğmeye kadar bütün yolunu kurmayı seviyorum.</p>
+          <p data-i18n="about2">Projelerimin çoğunda verinin de bir payı var: su tüketimini tahmin eden bir model, okudukça öğrenen bir haber akışı ya da hakeme yardım eden bir yapay zekâ gibi. Bitirme tezimde motosiklet videolarından şerit sınırlarını çıkarmaya çalışıyorum.</p>
         </div>
-        <p>Teknik dokümantasyonları, veri bilimi makalelerini ve yazılım geliştirme kaynaklarını takip edebilme yetkinliği.</p>
-      </article>
-    </section>
-
-    <section class="section contact" id="contact">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Contact</p>
-        <h2>İletişim</h2>
-      </div>
-      <div class="contact-grid">
-        <div class="contact-info reveal">
-          <a href="mailto:busratekdemir@gmail.com">busratekdemir@gmail.com</a>
-          <a href="tel:+905011860849">+90 501 186 08 49</a>
-          <a href="https://www.linkedin.com/in/büşra-t-a114b2244/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="https://github.com/busratekdemir" target="_blank" rel="noopener noreferrer">GitHub</a>
-        </div>
-        <form class="contact-form reveal">
-          <label>
-            <span>Ad Soyad</span>
-            <input type="text" name="name" placeholder="Adınız Soyadınız">
-          </label>
-          <label>
-            <span>E-posta</span>
-            <input type="email" name="email" placeholder="ornek@mail.com">
-          </label>
-          <label>
-            <span>Mesaj</span>
-            <textarea name="message" rows="5" placeholder="Mesajınızı yazın"></textarea>
-          </label>
-          <button class="btn primary" type="submit">Gönder</button>
-        </form>
+        <dl class="facts">
+          <div><dt data-i18n="factSchool">Okul</dt><dd data-i18n="factSchoolV">Manisa Celal Bayar Üniversitesi, Yazılım Mühendisliği</dd></div>
+          <div><dt data-i18n="factYear">Sınıf</dt><dd data-i18n="factYearV">4. sınıf (2023'ten beri)</dd></div>
+          <div><dt data-i18n="factGpa">Ortalama</dt><dd data-i18n="factGpaV">3,06 / 4,00</dd></div>
+          <div><dt data-i18n="factLang">İngilizce</dt><dd>B2</dd></div>
+          <div><dt data-i18n="factCert">Eğitim ve etkinlik</dt><dd data-i18n="factCertV">Paralel Programlama – Python (Udemy), Yapay Zekâ Zirvesi 2024 (BTK ve Google)</dd></div>
+        </dl>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <p>© 2026 Büşra Tekdemir. All rights reserved.</p>
-    <div class="footer-links">
-      <a href="https://github.com/busratekdemir" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.21.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.46-1.16-1.12-1.47-1.12-1.47-.91-.62.07-.61.07-.61 1.01.07 1.54 1.04 1.54 1.04.9 1.53 2.36 1.09 2.93.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.93 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.57 9.57 0 0 1 12 6.02c.85 0 1.7.11 2.5.33 1.9-1.29 2.74-1.02 2.74-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.83-2.34 4.67-4.57 4.92.36.31.68.92.68 1.86v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
-      </a>
-      <a href="https://www.linkedin.com/in/büşra-t-a114b2244/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.94 8.88H3.75v10.37h3.19V8.88ZM5.35 4.75a1.85 1.85 0 1 0 0 3.7 1.85 1.85 0 0 0 0-3.7Zm14.9 8.55c0-3.12-1.66-4.57-3.87-4.57a3.34 3.34 0 0 0-3.01 1.65h-.04v-1.5h-3.06v10.37h3.19v-5.13c0-1.35.25-2.66 1.93-2.66 1.65 0 1.67 1.55 1.67 2.74v5.05h3.19V13.3Z"/></svg>
-      </a>
+  <footer class="contact" id="iletisim">
+    <div class="wrap">
+      <h2 data-i18n="contactTitle">Birlikte çalışalım</h2>
+      <p data-i18n="contactText">Staj, iş ya da proje fikri için bana e-posta yazabilirsin.</p>
+      <p class="mail"><a href="mailto:busratekdemir@gmail.com">busratekdemir@gmail.com</a></p>
+      <div class="actions">
+        <button class="btn light" type="button" id="copy" data-i18n="copy">E-postayı kopyala</button>
+        <a class="btn line" href="https://github.com/busratekdemir" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn line" href="https://www.linkedin.com/in/b%C3%BC%C5%9Fra-t-a114b2244/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <p class="small">© 2026 Büşra Tekdemir</p>
     </div>
   </footer>
 
+  <script src="scenes.js"></script>
+  <script src="projects.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
